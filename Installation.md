@@ -35,5 +35,5 @@ cat README.md
 
 5. Copy the library files to your project using this command :
 ```bash
-cp src/ path/to/your/project # Copy Library Files to Your Project
+cp -r src/ path/to/your/project
 ```
