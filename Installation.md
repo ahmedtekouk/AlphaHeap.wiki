@@ -37,3 +37,5 @@ cat README.md
 ```bash
 cp -r src/ path/to/your/project
 ```
+
+6. And now you can use the library in your project by including `aheap.h` and start using library functions.
